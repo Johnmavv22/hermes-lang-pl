@@ -1,0 +1,8 @@
+name: hermes-lang-pl
+version: 1.0.0
+description: Polski język interfejsu Hermesa (CLI, TUI, Desktop) — pełne tłumaczenie.
+author: Bartosz
+provides_locales:
+  - id: pl
+    endonym: Polski
+    rtl: false
